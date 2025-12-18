@@ -5,7 +5,7 @@ from openai import OpenAI
 # ------------------------------
 # ⚠️ Mets tes vraies clés ici
 # ------------------------------
-TELEGRAM_TOKEN = "https://t.me/EtudiantFranceBot"
+TELEGRAM_TOKEN = "8341379836:AAGlWkzUexZQlOFEW8ONQoaomsYrm0eF3Dg"
 OPENAI_API_KEY = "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"
 
 bot = telebot.TeleBot(TELEGRAM_TOKEN)
